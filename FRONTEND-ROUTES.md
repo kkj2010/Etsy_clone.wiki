@@ -5,17 +5,12 @@
 + `/Sign up` 
   + Session form
 +  `/Users/:id` 
-   +  User Profile
-      + User Picture
-      + User Info
-+ `/products` 
-  + Product Index
++ `/products/category` 
+  + Product Index by category
 + `/products/new` 
   +  New product- product form/upload image
-+ `/products/edit` 
-  + Edit product- product form/upload image
-+ `/products/productId` 
++ `/products/category/productId` 
   + Product show
-+ `/cart/userId`
+  + Review/comment show/create/delete
++ `/cart`
   + User Cart (display all cart items, price & qty)
-+ `/product/:productId/comments` 
